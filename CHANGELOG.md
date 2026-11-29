@@ -2,6 +2,11 @@
 
 Newest first. A knob only installs a version higher than the one it is running.
 
+## 1.14.1
+
+- Removed Knob Test and Token Settings from the Settings menu.
+- Removed Token Mode from the main menu, since this hardware has no card slot.
+
 ## 1.14.0
 
 - New: Storm and Mana counters under "Roll or Count". They clear when the turn passes. In solo, hold the roll button to switch it to CAST for one-tap access.

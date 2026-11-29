@@ -2,7 +2,7 @@
 
 A Magic: The Gathering Commander life tracker that lives on a round knob display. Turn the knob to change life, drag between players to deal damage, and let the goblin keep the score.
 
-Current version: **1.14.0**
+Current version: **1.14.1**
 
 ## What it does
 
